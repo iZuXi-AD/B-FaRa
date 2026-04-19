@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Produk</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Usaha Ibu</h1>
+    <p>Katalog Produk & Pemesanan via WhatsApp</p>
+  </header>
+
+  <div class="container">
+    <div class="search-bar">
+      <input type="text" id="search" placeholder="Cari produk..." />
+    </div>
+
+    <div class="layout">
+      <div class="grid" id="productGrid"></div>
+
+      <!-- CART SIDEBAR -->
+      <aside class="cart">
+        <h2>Keranjang</h2>
+        <div id="cartItems"></div>
+        <div class="cart-footer">
+          <div id="totalPrice">Total: Rp 0</div>
+          <button onclick="sendToWhatsApp()" class="btn checkout-btn">
+            Kirim ke WhatsApp
+          </button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Usaha Ibu
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
